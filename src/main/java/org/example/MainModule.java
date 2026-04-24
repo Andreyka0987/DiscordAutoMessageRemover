@@ -57,11 +57,12 @@ public class MainModule extends JFrame implements ActionListener, KeyListener {
                 if (!isEntered){
                     try {
                         Thread.sleep(5000);
+//                        Point a = MouseInfo.getPointerInfo().getLocation();
+//                        System.out.println("X: "+a.x+"\n"+"Y: "+a.y+"\n");
                     } catch (InterruptedException ex) {
                         throw new RuntimeException(ex);
                     }
                 }
-                removeMessage();
 
                 isEntered = true;
                 int i = 0;
@@ -92,36 +93,34 @@ public class MainModule extends JFrame implements ActionListener, KeyListener {
             Robot robot = new Robot();
 
             //new message
-            robot.mouseMove(1655,192);
+            robot.mouseMove(1876,217);
 
 
             robot.mousePress(InputEvent.BUTTON3_MASK);
             robot.mouseRelease(InputEvent.BUTTON3_MASK);
             Thread.sleep(100);
 
-            robot.mouseMove(1730,291);
+            robot.mouseMove(1811,307);
 
 
             robot.mousePress(InputEvent.BUTTON1_MASK);
             robot.mouseRelease(InputEvent.BUTTON1_MASK);
-            Thread.sleep(100);
+            Thread.sleep(500);
 
             for (int i =0;i<250;i++) {
                 robot.mouseMove(1067, 628+i);
                 robot.mousePress(InputEvent.BUTTON1_MASK);
-                Thread.sleep(1);
+            //    Thread.sleep(1);
                 robot.mouseRelease(InputEvent.BUTTON1_MASK);
             }
+            Thread.sleep(600);
 
-
-            Thread.sleep(100);
 
             //sort
             robot.mouseMove(1871,100);
 
 
             robot.mousePress(InputEvent.BUTTON1_MASK);
-            Thread.sleep(10);
             robot.mouseRelease(InputEvent.BUTTON1_MASK);
             Thread.sleep(100);
 
@@ -130,42 +129,38 @@ public class MainModule extends JFrame implements ActionListener, KeyListener {
             robot.mouseMove(1802,191);
 
             robot.mousePress(InputEvent.BUTTON1_MASK);
-            Thread.sleep(10);
             robot.mouseRelease(InputEvent.BUTTON1_MASK);
-            Thread.sleep(750);
+            Thread.sleep(800);
 
 
             //new message
-            robot.mouseMove(1655,192);
+            robot.mouseMove(1876,217);
 
 
             robot.mousePress(InputEvent.BUTTON3_MASK);
-            Thread.sleep(10);
             robot.mouseRelease(InputEvent.BUTTON3_MASK);
             Thread.sleep(100);
 
-            robot.mouseMove(1730,291);
+            robot.mouseMove(1811,307);
 
 
             robot.mousePress(InputEvent.BUTTON1_MASK);
-            Thread.sleep(10);
             robot.mouseRelease(InputEvent.BUTTON1_MASK);
-            Thread.sleep(100);
+            Thread.sleep(500);
 
             for (int i =0;i<250;i++) {
                 robot.mouseMove(1067, 628+i);
                 robot.mousePress(InputEvent.BUTTON1_MASK);
-                Thread.sleep(1);
+            //    Thread.sleep(1);
                 robot.mouseRelease(InputEvent.BUTTON1_MASK);
             }
-
+            Thread.sleep(600);
 
             //sort
             robot.mouseMove(1871,100);
 
 
             robot.mousePress(InputEvent.BUTTON1_MASK);
-            Thread.sleep(10);
             robot.mouseRelease(InputEvent.BUTTON1_MASK);
             Thread.sleep(100);
 
@@ -174,13 +169,26 @@ public class MainModule extends JFrame implements ActionListener, KeyListener {
 
 
             robot.mousePress(InputEvent.BUTTON1_MASK);
-            Thread.sleep(10);
             robot.mouseRelease(InputEvent.BUTTON1_MASK);
-            Thread.sleep(750);
+            Thread.sleep(800);
 
 
 
             /*
+
+            new delete buttons
+
+            1.
+
+            X: 1876
+            Y: 217
+
+            2.
+
+            X: 1811
+            Y: 307
+
+
 
 
         X: 1672
